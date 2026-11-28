@@ -1,0 +1,5060 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401180989301363,
+                35.11025444818539,
+                0
+              ],
+              [
+                9.400261859659079,
+                35.11074445039533,
+                0
+              ],
+              [
+                9.400024445208622,
+                35.11044374124764,
+                0
+              ],
+              [
+                9.400852374225597,
+                35.10997042216466,
+                0
+              ],
+              [
+                9.401180989301363,
+                35.11025444818539,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6609,
+        "LOT_NUM": 1,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3960,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401565532632095,
+                35.11058680959688,
+                0
+              ],
+              [
+                9.400560442452509,
+                35.11112263472124,
+                0
+              ],
+              [
+                9.400261859659079,
+                35.11074445039533,
+                0
+              ],
+              [
+                9.401180989301363,
+                35.11025444818539,
+                0
+              ],
+              [
+                9.401565532632095,
+                35.11058680959688,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6610,
+        "LOT_NUM": 2,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5230,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401947965422615,
+                35.11091734536439,
+                0
+              ],
+              [
+                9.400859015948766,
+                35.11150081921123,
+                0
+              ],
+              [
+                9.400560442452509,
+                35.11112263472124,
+                0
+              ],
+              [
+                9.401565532632095,
+                35.11058680959688,
+                0
+              ],
+              [
+                9.401947965422615,
+                35.11091734536439,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6611,
+        "LOT_NUM": 3,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5680,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40217263268558,
+                35.11147422289972,
+                0
+              ],
+              [
+                9.401126735482654,
+                35.11185657916823,
+                0
+              ],
+              [
+                9.401072144619874,
+                35.1117749233098,
+                0
+              ],
+              [
+                9.401012776190733,
+                35.11169554925157,
+                0
+              ],
+              [
+                9.400859015948766,
+                35.11150081921123,
+                0
+              ],
+              [
+                9.401947965422615,
+                35.11091734536439,
+                0
+              ],
+              [
+                9.40217263268558,
+                35.11147422289972,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6612,
+        "LOT_NUM": 4,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 6100,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 5,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402383795192469,
+                35.11211159171084,
+                0
+              ],
+              [
+                9.401308849384527,
+                35.11224310095906,
+                0
+              ],
+              [
+                9.401272975882316,
+                35.11214356254549,
+                0
+              ],
+              [
+                9.401230579552811,
+                35.11204577160055,
+                0
+              ],
+              [
+                9.40118178473285,
+                35.11195001625625,
+                0
+              ],
+              [
+                9.401126735482654,
+                35.11185657916823,
+                0
+              ],
+              [
+                9.40217263268558,
+                35.11147422289972,
+                0
+              ],
+              [
+                9.402371099399312,
+                35.11196617834184,
+                0
+              ],
+              [
+                9.402383795192469,
+                35.11211159171084,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 5,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 6,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402407695597482,
+                35.1123854530195,
+                0
+              ],
+              [
+                9.402358958613146,
+                35.11274558038201,
+                0
+              ],
+              [
+                9.40138547583105,
+                35.11265661758932,
+                0
+              ],
+              [
+                9.401376701221281,
+                35.11255209855607,
+                0
+              ],
+              [
+                9.401360969857848,
+                35.11244813186313,
+                0
+              ],
+              [
+                9.401338330482455,
+                35.11234502934138,
+                0
+              ],
+              [
+                9.401308849384527,
+                35.11224310095906,
+                0
+              ],
+              [
+                9.402383795192469,
+                35.11211159171084,
+                0
+              ],
+              [
+                9.402407695597482,
+                35.1123854530195,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 6,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402358958613146,
+                35.11274558038201,
+                0
+              ],
+              [
+                9.40230439312807,
+                35.11314881030828,
+                0
+              ],
+              [
+                9.401357628781179,
+                35.11306230058798,
+                0
+              ],
+              [
+                9.401373217328379,
+                35.11294712733063,
+                0
+              ],
+              [
+                9.401383283746712,
+                35.1128505026927,
+                0
+              ],
+              [
+                9.401387373524008,
+                35.11275358314194,
+                0
+              ],
+              [
+                9.40138547583105,
+                35.11265661758932,
+                0
+              ],
+              [
+                9.402358958613146,
+                35.11274558038201,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 7,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40230439312807,
+                35.11314881030828,
+                0
+              ],
+              [
+                9.402249826067468,
+                35.11355204830578,
+                0
+              ],
+              [
+                9.401303048286678,
+                35.11346553010975,
+                0
+              ],
+              [
+                9.401357628781179,
+                35.11306230058798,
+                0
+              ],
+              [
+                9.40230439312807,
+                35.11314881030828,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 8,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "9 1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.3972066668023,
+                35.11384811824239,
+                0
+              ],
+              [
+                9.397169242461535,
+                35.11393286725483,
+                0
+              ],
+              [
+                9.397066103728987,
+                35.11390211564245,
+                0
+              ],
+              [
+                9.397103530353467,
+                35.11381736575193,
+                0
+              ],
+              [
+                9.3972066668023,
+                35.11384811824239,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": "9 1",
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402249826067468,
+                35.11355204830578,
+                0
+              ],
+              [
+                9.40219025651506,
+                35.11395482043128,
+                0
+              ],
+              [
+                9.401248478203385,
+                35.11386875053039,
+                0
+              ],
+              [
+                9.401303048286678,
+                35.11346553010975,
+                0
+              ],
+              [
+                9.402249826067468,
+                35.11355204830578,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 9,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 10,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40219025651506,
+                35.11395482043128,
+                0
+              ],
+              [
+                9.40213068530291,
+                35.11435759341008,
+                0
+              ],
+              [
+                9.401247440366188,
+                35.11427688212235,
+                0
+              ],
+              [
+                9.401246244771912,
+                35.11427677246316,
+                0
+              ],
+              [
+                9.401193896672437,
+                35.11427197995666,
+                0
+              ],
+              [
+                9.401248478203385,
+                35.11386875053039,
+                0
+              ],
+              [
+                9.40219025651506,
+                35.11395482043128,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 10,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 11,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40213068530291,
+                35.11435759341008,
+                0
+              ],
+              [
+                9.402071113519497,
+                35.11476036543508,
+                0
+              ],
+              [
+                9.401191661893737,
+                35.11468000457192,
+                0
+              ],
+              [
+                9.401246244771912,
+                35.11427677246316,
+                0
+              ],
+              [
+                9.401247440366188,
+                35.11427688212235,
+                0
+              ],
+              [
+                9.40213068530291,
+                35.11435759341008,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 11,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 12,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402071113519497,
+                35.11476036543508,
+                0
+              ],
+              [
+                9.402011540116145,
+                35.11516314642869,
+                0
+              ],
+              [
+                9.401137090511007,
+                35.11508322487082,
+                0
+              ],
+              [
+                9.401191661893737,
+                35.11468000457192,
+                0
+              ],
+              [
+                9.402071113519497,
+                35.11476036543508,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 12,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 13,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.402011540116145,
+                35.11516314642869,
+                0
+              ],
+              [
+                9.401951968296393,
+                35.11556591834592,
+                0
+              ],
+              [
+                9.401082508821972,
+                35.11548646318872,
+                0
+              ],
+              [
+                9.401137090511007,
+                35.11508322487082,
+                0
+              ],
+              [
+                9.402011540116145,
+                35.11516314642869,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 13,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 14,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401951968296393,
+                35.11556591834592,
+                0
+              ],
+              [
+                9.401892394816805,
+                35.1159686911164,
+                0
+              ],
+              [
+                9.401027925473047,
+                35.11588969244541,
+                0
+              ],
+              [
+                9.401082508821972,
+                35.11548646318872,
+                0
+              ],
+              [
+                9.401951968296393,
+                35.11556591834592,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6613,
+        "LOT_NUM": 14,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3690,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 15,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401892394816805,
+                35.1159686911164,
+                0
+              ],
+              [
+                9.401832820761461,
+                35.1163714620314,
+                0
+              ],
+              [
+                9.400921004376816,
+                35.1162881443292,
+                0
+              ],
+              [
+                9.40097557752531,
+                35.1158849151781,
+                0
+              ],
+              [
+                9.401027925473047,
+                35.11588969244541,
+                0
+              ],
+              [
+                9.401892394816805,
+                35.1159686911164,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6614,
+        "LOT_NUM": 15,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3905,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 16,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401832820761461,
+                35.1163714620314,
+                0
+              ],
+              [
+                9.401736319785018,
+                35.11702389069684,
+                0
+              ],
+              [
+                9.400946194517926,
+                35.11678835011345,
+                0
+              ],
+              [
+                9.400867394057535,
+                35.11668416551106,
+                0
+              ],
+              [
+                9.400921004376816,
+                35.1162881443292,
+                0
+              ],
+              [
+                9.401832820761461,
+                35.1163714620314,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6615,
+        "LOT_NUM": 16,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5375,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 17,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401411336260558,
+                35.11776142826312,
+                0
+              ],
+              [
+                9.401373175090667,
+                35.11798965164219,
+                0
+              ],
+              [
+                9.400665553304783,
+                35.11777809502475,
+                0
+              ],
+              [
+                9.400994571265175,
+                35.11703295992841,
+                0
+              ],
+              [
+                9.401532996572158,
+                35.11719346807259,
+                0
+              ],
+              [
+                9.401703709874235,
+                35.1172443563512,
+                0
+              ],
+              [
+                9.401626323191996,
+                35.11776753944246,
+                0
+              ],
+              [
+                9.401579396536485,
+                35.11775249464007,
+                0
+              ],
+              [
+                9.40156978063637,
+                35.11780747724743,
+                0
+              ],
+              [
+                9.401569587521182,
+                35.11780860233067,
+                0
+              ],
+              [
+                9.401411336260558,
+                35.11776142826312,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 17,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 18,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400994571265175,
+                35.11703295992841,
+                0
+              ],
+              [
+                9.400665553304783,
+                35.11777809502475,
+                0
+              ],
+              [
+                9.400149982477954,
+                35.11762395309414,
+                0
+              ],
+              [
+                9.400478820989816,
+                35.11687921040174,
+                0
+              ],
+              [
+                9.400994571265175,
+                35.11703295992841,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6616,
+        "LOT_NUM": 18,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 19,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400478820989816,
+                35.11687921040174,
+                0
+              ],
+              [
+                9.400149982477954,
+                35.11762395309414,
+                0
+              ],
+              [
+                9.39963441796413,
+                35.1174698089392,
+                0
+              ],
+              [
+                9.399953738382008,
+                35.11674665281029,
+                0
+              ],
+              [
+                9.399963083651544,
+                35.11672546764456,
+                0
+              ],
+              [
+                9.400478820989816,
+                35.11687921040174,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6617,
+        "LOT_NUM": 19,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 20,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399953738382008,
+                35.11674665281029,
+                0
+              ],
+              [
+                9.39963441796413,
+                35.1174698089392,
+                0
+              ],
+              [
+                9.39911883779308,
+                35.11731565812378,
+                0
+              ],
+              [
+                9.399447348188117,
+                35.11657171365918,
+                0
+              ],
+              [
+                9.399963083651544,
+                35.11672546764456,
+                0
+              ],
+              [
+                9.399953738382008,
+                35.11674665281029,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6618,
+        "LOT_NUM": 20,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 21,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399447348188117,
+                35.11657171365918,
+                0
+              ],
+              [
+                9.39911883779308,
+                35.11731565812378,
+                0
+              ],
+              [
+                9.398603276033047,
+                35.11716151045457,
+                0
+              ],
+              [
+                9.398913650711977,
+                35.11645864714734,
+                0
+              ],
+              [
+                9.398931614639295,
+                35.11641795656093,
+                0
+              ],
+              [
+                9.399447348188117,
+                35.11657171365918,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6619,
+        "LOT_NUM": 21,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 22,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398913650711977,
+                35.11645864714734,
+                0
+              ],
+              [
+                9.398603276033047,
+                35.11716151045457,
+                0
+              ],
+              [
+                9.398087717293851,
+                35.11700736057204,
+                0
+              ],
+              [
+                9.398397918818512,
+                35.11630487964871,
+                0
+              ],
+              [
+                9.398913650711977,
+                35.11645864714734,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6620,
+        "LOT_NUM": 22,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4160,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 23,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398397918818512,
+                35.11630487964871,
+                0
+              ],
+              [
+                9.398087717293851,
+                35.11700736057204,
+                0
+              ],
+              [
+                9.39757215607971,
+                35.11685320669082,
+                0
+              ],
+              [
+                9.39788218892753,
+                35.1161511270714,
+                0
+              ],
+              [
+                9.398397918818512,
+                35.11630487964871,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6621,
+        "LOT_NUM": 23,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4160,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 24,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39788218892753,
+                35.1161511270714,
+                0
+              ],
+              [
+                9.39757215607971,
+                35.11685320669082,
+                0
+              ],
+              [
+                9.397056596789099,
+                35.11669905059996,
+                0
+              ],
+              [
+                9.397366460959923,
+                35.11599737318474,
+                0
+              ],
+              [
+                9.39788218892753,
+                35.1161511270714,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6622,
+        "LOT_NUM": 24,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4160,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 25,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397366460959923,
+                35.11599737318474,
+                0
+              ],
+              [
+                9.397056596789099,
+                35.11669905059996,
+                0
+              ],
+              [
+                9.396541043820399,
+                35.1165448940885,
+                0
+              ],
+              [
+                9.396850734867634,
+                35.11584360807004,
+                0
+              ],
+              [
+                9.397366460959923,
+                35.11599737318474,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6623,
+        "LOT_NUM": 25,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4160,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 26,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396850734867634,
+                35.11584360807004,
+                0
+              ],
+              [
+                9.396541043820399,
+                35.1165448940885,
+                0
+              ],
+              [
+                9.39602548837692,
+                35.11639073357842,
+                0
+              ],
+              [
+                9.396334999720606,
+                35.11568984078025,
+                0
+              ],
+              [
+                9.396850734867634,
+                35.11584360807004,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6624,
+        "LOT_NUM": 26,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4160,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 27,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396334999720606,
+                35.11568984078025,
+                0
+              ],
+              [
+                9.39602548837692,
+                35.11639073357842,
+                0
+              ],
+              [
+                9.395509928268318,
+                35.11623656997858,
+                0
+              ],
+              [
+                9.395837242826294,
+                35.11549539913482,
+                0
+              ],
+              [
+                9.396352964812463,
+                35.11564915958049,
+                0
+              ],
+              [
+                9.396334999720606,
+                35.11568984078025,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6625,
+        "LOT_NUM": 27,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 28,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.395837242826294,
+                35.11549539913482,
+                0
+              ],
+              [
+                9.395509928268318,
+                35.11623656997858,
+                0
+              ],
+              [
+                9.394994373375594,
+                35.11608240415843,
+                0
+              ],
+              [
+                9.395321528154708,
+                35.11534161752454,
+                0
+              ],
+              [
+                9.395837242826294,
+                35.11549539913482,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6626,
+        "LOT_NUM": 28,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 29,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.395321528154708,
+                35.11534161752454,
+                0
+              ],
+              [
+                9.394994373375594,
+                35.11608240415843,
+                0
+              ],
+              [
+                9.394478828101397,
+                35.11592823880887,
+                0
+              ],
+              [
+                9.394828600989612,
+                35.11513624515333,
+                0
+              ],
+              [
+                9.394946029654857,
+                35.11519654834297,
+                0
+              ],
+              [
+                9.395067617952991,
+                35.11525100373567,
+                0
+              ],
+              [
+                9.395192933648561,
+                35.11529941705513,
+                0
+              ],
+              [
+                9.395321528154708,
+                35.11534161752454,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6627,
+        "LOT_NUM": 29,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4500,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 30,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.394828600989612,
+                35.11513624515333,
+                0
+              ],
+              [
+                9.394478828101397,
+                35.11592823880887,
+                0
+              ],
+              [
+                9.393612644275827,
+                35.11566921409964,
+                0
+              ],
+              [
+                9.394384812699194,
+                35.1148195928943,
+                0
+              ],
+              [
+                9.394465525030968,
+                35.11489015764495,
+                0
+              ],
+              [
+                9.394550482072024,
+                35.11495727297319,
+                0
+              ],
+              [
+                9.394639467900204,
+                35.115020766443,
+                0
+              ],
+              [
+                9.39473225346576,
+                35.11508047467853,
+                0
+              ],
+              [
+                9.394828600989612,
+                35.11513624515333,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6628,
+        "LOT_NUM": 30,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 7060,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 31,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.394384812699194,
+                35.1148195928943,
+                0
+              ],
+              [
+                9.393612644275827,
+                35.11566921409964,
+                0
+              ],
+              [
+                9.392748502295342,
+                35.1154107924303,
+                0
+              ],
+              [
+                9.394033694887442,
+                35.11442838928761,
+                0
+              ],
+              [
+                9.394206987206882,
+                35.11463412039677,
+                0
+              ],
+              [
+                9.394263144291786,
+                35.1146979346097,
+                0
+              ],
+              [
+                9.394322453641724,
+                35.11475979353236,
+                0
+              ],
+              [
+                9.394384812699194,
+                35.1148195928943,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6629,
+        "LOT_NUM": 31,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 9040,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 32,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.394033694887442,
+                35.11442838928761,
+                0
+              ],
+              [
+                9.392748502295342,
+                35.1154107924303,
+                0
+              ],
+              [
+                9.391986273701912,
+                35.1151828414099,
+                0
+              ],
+              [
+                9.392258492107388,
+                35.11497842287137,
+                0
+              ],
+              [
+                9.392331782539978,
+                35.11492338637905,
+                0
+              ],
+              [
+                9.392396719927406,
+                35.11487462219238,
+                0
+              ],
+              [
+                9.39244668340149,
+                35.11483710220093,
+                0
+              ],
+              [
+                9.392507137474785,
+                35.11479170506318,
+                0
+              ],
+              [
+                9.392573919317863,
+                35.11474155607952,
+                0
+              ],
+              [
+                9.392858717133905,
+                35.114527687807,
+                0
+              ],
+              [
+                9.393660537409307,
+                35.11398542625107,
+                0
+              ],
+              [
+                9.394033694887442,
+                35.11442838928761,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6630,
+        "LOT_NUM": 32,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 2,
+        "LOT_LIB_ETAPE": "Réservé",
+        "LOT_SUP_LOTIS": 11565,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 33,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.394886116807017,
+                35.11426805798255,
+                0
+              ],
+              [
+                9.39453426208583,
+                35.1144681852425,
+                0
+              ],
+              [
+                9.394366327938375,
+                35.11444307867274,
+                0
+              ],
+              [
+                9.39392557846756,
+                35.11391986686267,
+                0
+              ],
+              [
+                9.393916038427855,
+                35.11390631525879,
+                0
+              ],
+              [
+                9.393909181898,
+                35.11389170713574,
+                0
+              ],
+              [
+                9.393905177403758,
+                35.11387640083081,
+                0
+              ],
+              [
+                9.393904122206788,
+                35.11386076843852,
+                0
+              ],
+              [
+                9.393906042287453,
+                35.11384519220373,
+                0
+              ],
+              [
+                9.39391089008525,
+                35.11383005100315,
+                0
+              ],
+              [
+                9.393918547765002,
+                35.11381571492444,
+                0
+              ],
+              [
+                9.394295949046862,
+                35.11356746451466,
+                0
+              ],
+              [
+                9.394886116807017,
+                35.11426805798255,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6631,
+        "LOT_NUM": 33,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4560,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 34,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.395337207063442,
+                35.11401148217035,
+                0
+              ],
+              [
+                9.394886116807017,
+                35.11426805798255,
+                0
+              ],
+              [
+                9.394295949046862,
+                35.11356746451466,
+                0
+              ],
+              [
+                9.394725270318947,
+                35.11328506256464,
+                0
+              ],
+              [
+                9.395337207063442,
+                35.11401148217035,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6632,
+        "LOT_NUM": 34,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4810,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 35,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.395788284654776,
+                35.11375491463841,
+                0
+              ],
+              [
+                9.395337207063442,
+                35.11401148217035,
+                0
+              ],
+              [
+                9.394725270318947,
+                35.11328506256464,
+                0
+              ],
+              [
+                9.395169480790894,
+                35.11302033205583,
+                0
+              ],
+              [
+                9.395788284654776,
+                35.11375491463841,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6633,
+        "LOT_NUM": 35,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4950,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 36,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396223304019104,
+                35.11350748725009,
+                0
+              ],
+              [
+                9.395788284654776,
+                35.11375491463841,
+                0
+              ],
+              [
+                9.395169480790894,
+                35.11302033205583,
+                0
+              ],
+              [
+                9.395226206175089,
+                35.11299033446417,
+                0
+              ],
+              [
+                9.395616109162408,
+                35.11278670136252,
+                0
+              ],
+              [
+                9.396193326921313,
+                35.1134718951604,
+                0
+              ],
+              [
+                9.396223304019104,
+                35.11350748725009,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6634,
+        "LOT_NUM": 36,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4735,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 37,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396660485949683,
+                35.11320618248358,
+                0
+              ],
+              [
+                9.396193326921313,
+                35.1134718951604,
+                0
+              ],
+              [
+                9.395616109162408,
+                35.11278670136252,
+                0
+              ],
+              [
+                9.396095991883659,
+                35.11253608828901,
+                0
+              ],
+              [
+                9.396660485949683,
+                35.11320618248358,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6635,
+        "LOT_NUM": 37,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4735,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 38,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397111564803,
+                35.11294960911651,
+                0
+              ],
+              [
+                9.396660485949683,
+                35.11320618248358,
+                0
+              ],
+              [
+                9.396095991883659,
+                35.11253608828901,
+                0
+              ],
+              [
+                9.396477599088383,
+                35.11233680597374,
+                0
+              ],
+              [
+                9.396559518687779,
+                35.11229429244062,
+                0
+              ],
+              [
+                9.397111564803,
+                35.11294960911651,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6636,
+        "LOT_NUM": 38,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4470,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 39,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397562640780283,
+                35.11269302596354,
+                0
+              ],
+              [
+                9.397111564803,
+                35.11294960911651,
+                0
+              ],
+              [
+                9.396559518687779,
+                35.11229429244062,
+                0
+              ],
+              [
+                9.397023783341186,
+                35.11205337518669,
+                0
+              ],
+              [
+                9.397562640780283,
+                35.11269302596354,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6637,
+        "LOT_NUM": 39,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4365,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 40,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398013725987303,
+                35.11243644019875,
+                0
+              ],
+              [
+                9.397562640780283,
+                35.11269302596354,
+                0
+              ],
+              [
+                9.397023783341186,
+                35.11205337518669,
+                0
+              ],
+              [
+                9.397488044114338,
+                35.11181244805156,
+                0
+              ],
+              [
+                9.398013725987303,
+                35.11243644019875,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6638,
+        "LOT_NUM": 40,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4260,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 41,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398468473269311,
+                35.11217776766281,
+                0
+              ],
+              [
+                9.398013725987303,
+                35.11243644019875,
+                0
+              ],
+              [
+                9.397488044114338,
+                35.11181244805156,
+                0
+              ],
+              [
+                9.397956089407138,
+                35.11156954908029,
+                0
+              ],
+              [
+                9.398468473269311,
+                35.11217776766281,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6639,
+        "LOT_NUM": 41,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4190,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 42,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398945831583534,
+                35.11195885699437,
+                0
+              ],
+              [
+                9.39849843985403,
+                35.11221335021308,
+                0
+              ],
+              [
+                9.398468473269311,
+                35.11217776766281,
+                0
+              ],
+              [
+                9.397956089407138,
+                35.11156954908029,
+                0
+              ],
+              [
+                9.398121732666889,
+                35.11148359518255,
+                0
+              ],
+              [
+                9.3984155210618,
+                35.11132936463837,
+                0
+              ],
+              [
+                9.398945831583534,
+                35.11195885699437,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6640,
+        "LOT_NUM": 42,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4260,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 43,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399396907327066,
+                35.11170227512819,
+                0
+              ],
+              [
+                9.398945831583534,
+                35.11195885699437,
+                0
+              ],
+              [
+                9.3984155210618,
+                35.11132936463837,
+                0
+              ],
+              [
+                9.398878151075722,
+                35.11108649793814,
+                0
+              ],
+              [
+                9.399396907327066,
+                35.11170227512819,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6641,
+        "LOT_NUM": 43,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4200,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 44,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399847970318351,
+                35.11144568350884,
+                0
+              ],
+              [
+                9.399396907327066,
+                35.11170227512819,
+                0
+              ],
+              [
+                9.398878151075722,
+                35.11108649793814,
+                0
+              ],
+              [
+                9.399146992029191,
+                35.11094536944311,
+                0
+              ],
+              [
+                9.399335625101031,
+                35.1108375336964,
+                0
+              ],
+              [
+                9.399847970318351,
+                35.11144568350884,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6642,
+        "LOT_NUM": 44,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4115,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 45,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40019979901451,
+                35.1112455490147,
+                0
+              ],
+              [
+                9.399847970318351,
+                35.11144568350884,
+                0
+              ],
+              [
+                9.399335625101031,
+                35.1108375336964,
+                0
+              ],
+              [
+                9.39980817894119,
+                35.11056738167687,
+                0
+              ],
+              [
+                9.400235284773654,
+                35.11110836231342,
+                0
+              ],
+              [
+                9.40019979901451,
+                35.1112455490147,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6643,
+        "LOT_NUM": 45,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4150,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 46,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400744173410617,
+                35.11175292212477,
+                0
+              ],
+              [
+                9.400304329238939,
+                35.11198739689775,
+                0
+              ],
+              [
+                9.399941633744866,
+                35.11155688031783,
+                0
+              ],
+              [
+                9.400286372647145,
+                35.11136077260176,
+                0
+              ],
+              [
+                9.400456332282161,
+                35.1113883359212,
+                0
+              ],
+              [
+                9.400744173410617,
+                35.11175292212477,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 46,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 47,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400304329238939,
+                35.11198739689775,
+                0
+              ],
+              [
+                9.400156528537586,
+                35.11232214158232,
+                0
+              ],
+              [
+                9.39963722809558,
+                35.1121765424981,
+                0
+              ],
+              [
+                9.399111457215366,
+                35.11202913199107,
+                0
+              ],
+              [
+                9.399941633744866,
+                35.11155688031783,
+                0
+              ],
+              [
+                9.400304329238939,
+                35.11198739689775,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 47,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 48,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401102004892943,
+                35.1124881957679,
+                0
+              ],
+              [
+                9.401116631199008,
+                35.11259133025719,
+                0
+              ],
+              [
+                9.400675830900232,
+                35.11246775736183,
+                0
+              ],
+              [
+                9.400156528537586,
+                35.11232214158232,
+                0
+              ],
+              [
+                9.400304329238939,
+                35.11198739689775,
+                0
+              ],
+              [
+                9.400744173410617,
+                35.11175292212477,
+                0
+              ],
+              [
+                9.400791853002023,
+                35.11181333211678,
+                0
+              ],
+              [
+                9.40085734899767,
+                35.11190212792832,
+                0
+              ],
+              [
+                9.400916104029012,
+                35.11199405332314,
+                0
+              ],
+              [
+                9.400967900198882,
+                35.11208876096782,
+                0
+              ],
+              [
+                9.4010125426245,
+                35.11218589804177,
+                0
+              ],
+              [
+                9.401049862694416,
+                35.11228509901243,
+                0
+              ],
+              [
+                9.401079720290175,
+                35.11238599103816,
+                0
+              ],
+              [
+                9.401102004892943,
+                35.1124881957679,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6644,
+        "LOT_NUM": 48,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4560,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 49,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40107542949938,
+                35.11318972782267,
+                0
+              ],
+              [
+                9.400912433321752,
+                35.11327623694707,
+                0
+              ],
+              [
+                9.400387915081415,
+                35.11311985578174,
+                0
+              ],
+              [
+                9.400675830900232,
+                35.11246775736183,
+                0
+              ],
+              [
+                9.401116631199008,
+                35.11259133025719,
+                0
+              ],
+              [
+                9.401122781318518,
+                35.11267427984178,
+                0
+              ],
+              [
+                9.401123975358086,
+                35.11275737657381,
+                0
+              ],
+              [
+                9.401120211228706,
+                35.11284042118032,
+                0
+              ],
+              [
+                9.401111498916674,
+                35.11292321524955,
+                0
+              ],
+              [
+                9.40107542949938,
+                35.11318972782267,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": null,
+        "LOT_NUM": 49,
+        "LOT_ETAT": null,
+        "LOT_ETAPE": null,
+        "LOT_LIB_ETAPE": "-",
+        "LOT_SUP_LOTIS": null,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 50,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400675830900232,
+                35.11246775736183,
+                0
+              ],
+              [
+                9.400387915081415,
+                35.11311985578174,
+                0
+              ],
+              [
+                9.399872201664904,
+                35.11296611148087,
+                0
+              ],
+              [
+                9.400156528537586,
+                35.11232214158232,
+                0
+              ],
+              [
+                9.400675830900232,
+                35.11246775736183,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6645,
+        "LOT_NUM": 50,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3820,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 51,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400156528537586,
+                35.11232214158232,
+                0
+              ],
+              [
+                9.399872201664904,
+                35.11296611148087,
+                0
+              ],
+              [
+                9.39935647915379,
+                35.11281235688993,
+                0
+              ],
+              [
+                9.39963722809558,
+                35.1121765424981,
+                0
+              ],
+              [
+                9.400156528537586,
+                35.11232214158232,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6646,
+        "LOT_NUM": 51,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3775,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 52,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39963722809558,
+                35.1121765424981,
+                0
+              ],
+              [
+                9.39935647915379,
+                35.11281235688993,
+                0
+              ],
+              [
+                9.398521961559615,
+                35.11256355317186,
+                0
+              ],
+              [
+                9.398493165976259,
+                35.11238083405831,
+                0
+              ],
+              [
+                9.399111457215366,
+                35.11202913199107,
+                0
+              ],
+              [
+                9.39963722809558,
+                35.1121765424981,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6647,
+        "LOT_NUM": 52,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5515,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 53,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401028006585856,
+                35.11354004768294,
+                0
+              ],
+              [
+                9.40093641128773,
+                35.11421674580733,
+                0
+              ],
+              [
+                9.400538022773821,
+                35.11410163639731,
+                0
+              ],
+              [
+                9.400020447960637,
+                35.11395209011683,
+                0
+              ],
+              [
+                9.400331782932168,
+                35.11324698976852,
+                0
+              ],
+              [
+                9.400951086862735,
+                35.11343161876506,
+                0
+              ],
+              [
+                9.401028006585856,
+                35.11354004768294,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6648,
+        "LOT_NUM": 53,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 6465,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 54,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400331782932168,
+                35.11324698976852,
+                0
+              ],
+              [
+                9.400020447960637,
+                35.11395209011683,
+                0
+              ],
+              [
+                9.399502873935464,
+                35.11380254431882,
+                0
+              ],
+              [
+                9.399798103781574,
+                35.11313392245033,
+                0
+              ],
+              [
+                9.399816066554518,
+                35.1130932317184,
+                0
+              ],
+              [
+                9.400331782932168,
+                35.11324698976852,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6649,
+        "LOT_NUM": 54,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4170,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 55,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399798103781574,
+                35.11313392245033,
+                0
+              ],
+              [
+                9.399502873935464,
+                35.11380254431882,
+                0
+              ],
+              [
+                9.398985299578952,
+                35.11365299449837,
+                0
+              ],
+              [
+                9.399282391315191,
+                35.11298016661669,
+                0
+              ],
+              [
+                9.399798103781574,
+                35.11313392245033,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6650,
+        "LOT_NUM": 55,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3955,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 56,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399282391315191,
+                35.11298016661669,
+                0
+              ],
+              [
+                9.398985299578952,
+                35.11365299449837,
+                0
+              ],
+              [
+                9.39846772052368,
+                35.11350344517848,
+                0
+              ],
+              [
+                9.398784645169567,
+                35.11278573511684,
+                0
+              ],
+              [
+                9.39930035436068,
+                35.1129394858774,
+                0
+              ],
+              [
+                9.399282391315191,
+                35.11298016661669,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6651,
+        "LOT_NUM": 56,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4220,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 57,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398784645169567,
+                35.11278573511684,
+                0
+              ],
+              [
+                9.39846772052368,
+                35.11350344517848,
+                0
+              ],
+              [
+                9.397950152115158,
+                35.11335389270183,
+                0
+              ],
+              [
+                9.39824921481062,
+                35.11267661714869,
+                0
+              ],
+              [
+                9.398374117313605,
+                35.11266333650279,
+                0
+              ],
+              [
+                9.398784645169567,
+                35.11278573511684,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6652,
+        "LOT_NUM": 57,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4220,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 58,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39824921481062,
+                35.11267661714869,
+                0
+              ],
+              [
+                9.397950152115158,
+                35.11335389270183,
+                0
+              ],
+              [
+                9.397484345669461,
+                35.11321929554175,
+                0
+              ],
+              [
+                9.397175848081035,
+                35.11313014824749,
+                0
+              ],
+              [
+                9.397465868630112,
+                35.11296518116053,
+                0
+              ],
+              [
+                9.397909690282583,
+                35.11271272513393,
+                0
+              ],
+              [
+                9.39824921481062,
+                35.11267661714869,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6653,
+        "LOT_NUM": 58,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3570,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 59,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397484345669461,
+                35.11321929554175,
+                0
+              ],
+              [
+                9.397295132175508,
+                35.1136477746122,
+                0
+              ],
+              [
+                9.396679930486611,
+                35.11346705942304,
+                0
+              ],
+              [
+                9.396616359936,
+                35.11344838271339,
+                0
+              ],
+              [
+                9.397175848081035,
+                35.11313014824749,
+                0
+              ],
+              [
+                9.397484345669461,
+                35.11321929554175,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6654,
+        "LOT_NUM": 59,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 2400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 60,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397103530353467,
+                35.11381736575193,
+                0
+              ],
+              [
+                9.397066103728987,
+                35.11390211564245,
+                0
+              ],
+              [
+                9.396528884626559,
+                35.11374194330695,
+                0
+              ],
+              [
+                9.396477309997769,
+                35.11372656635356,
+                0
+              ],
+              [
+                9.396448540486569,
+                35.11354384668994,
+                0
+              ],
+              [
+                9.396602552394738,
+                35.11345624128977,
+                0
+              ],
+              [
+                9.396616359936,
+                35.11344838271339,
+                0
+              ],
+              [
+                9.396679930486611,
+                35.11346705942304,
+                0
+              ],
+              [
+                9.397295132175508,
+                35.1136477746122,
+                0
+              ],
+              [
+                9.3972066668023,
+                35.11384811824239,
+                0
+              ],
+              [
+                9.397103530353467,
+                35.11381736575193,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6655,
+        "LOT_NUM": 60,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 5,
+        "LOT_LIB_ETAPE": "Non disponible",
+        "LOT_SUP_LOTIS": 2400,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 61,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397950152115158,
+                35.11335389270183,
+                0
+              ],
+              [
+                9.397633382004285,
+                35.11407125468132,
+                0
+              ],
+              [
+                9.397169242461535,
+                35.11393286725483,
+                0
+              ],
+              [
+                9.3972066668023,
+                35.11384811824239,
+                0
+              ],
+              [
+                9.397295132175508,
+                35.1136477746122,
+                0
+              ],
+              [
+                9.397484345669461,
+                35.11321929554175,
+                0
+              ],
+              [
+                9.397950152115158,
+                35.11335389270183,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6656,
+        "LOT_NUM": 61,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3800,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 62,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39846772052368,
+                35.11350344517848,
+                0
+              ],
+              [
+                9.398149098293574,
+                35.11422500846047,
+                0
+              ],
+              [
+                9.397633382004285,
+                35.11407125468132,
+                0
+              ],
+              [
+                9.397950152115158,
+                35.11335389270183,
+                0
+              ],
+              [
+                9.39846772052368,
+                35.11350344517848,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6657,
+        "LOT_NUM": 62,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4245,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 63,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398985299578952,
+                35.11365299449837,
+                0
+              ],
+              [
+                9.398664816541183,
+                35.11437876814407,
+                0
+              ],
+              [
+                9.398149098293574,
+                35.11422500846047,
+                0
+              ],
+              [
+                9.39846772052368,
+                35.11350344517848,
+                0
+              ],
+              [
+                9.398985299578952,
+                35.11365299449837,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6658,
+        "LOT_NUM": 63,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4270,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 64,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399502873935464,
+                35.11380254431882,
+                0
+              ],
+              [
+                9.399180547681413,
+                35.11453252558059,
+                0
+              ],
+              [
+                9.398664816541183,
+                35.11437876814407,
+                0
+              ],
+              [
+                9.398985299578952,
+                35.11365299449837,
+                0
+              ],
+              [
+                9.399502873935464,
+                35.11380254431882,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6659,
+        "LOT_NUM": 64,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4295,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 65,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400020447960637,
+                35.11395209011683,
+                0
+              ],
+              [
+                9.399696269722707,
+                35.11468627182517,
+                0
+              ],
+              [
+                9.399180547681413,
+                35.11453252558059,
+                0
+              ],
+              [
+                9.399502873935464,
+                35.11380254431882,
+                0
+              ],
+              [
+                9.400020447960637,
+                35.11395209011683,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6660,
+        "LOT_NUM": 65,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4320,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 66,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400538022773821,
+                35.11410163639731,
+                0
+              ],
+              [
+                9.4002119937312,
+                35.1148400257775,
+                0
+              ],
+              [
+                9.399696269722707,
+                35.11468627182517,
+                0
+              ],
+              [
+                9.400020447960637,
+                35.11395209011683,
+                0
+              ],
+              [
+                9.400538022773821,
+                35.11410163639731,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6661,
+        "LOT_NUM": 66,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4345,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 67,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40084479218715,
+                35.11489358724445,
+                0
+              ],
+              [
+                9.400681803316964,
+                35.11498008700553,
+                0
+              ],
+              [
+                9.4002119937312,
+                35.1148400257775,
+                0
+              ],
+              [
+                9.400538022773821,
+                35.11410163639731,
+                0
+              ],
+              [
+                9.40093641128773,
+                35.11421674580733,
+                0
+              ],
+              [
+                9.40084479218715,
+                35.11489358724445,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6662,
+        "LOT_NUM": 67,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4185,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 68,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40079738931853,
+                35.11524390685677,
+                0
+              ],
+              [
+                9.400705641610532,
+                35.11592160604241,
+                0
+              ],
+              [
+                9.40036407050953,
+                35.11581735615356,
+                0
+              ],
+              [
+                9.399849770660165,
+                35.11566037545246,
+                0
+              ],
+              [
+                9.40015586015025,
+                35.11496715875479,
+                0
+              ],
+              [
+                9.400720457257702,
+                35.11513546885094,
+                0
+              ],
+              [
+                9.40079738931853,
+                35.11524390685677,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6663,
+        "LOT_NUM": 68,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5970,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 69,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40015586015025,
+                35.11496715875479,
+                0
+              ],
+              [
+                9.399849770660165,
+                35.11566037545246,
+                0
+              ],
+              [
+                9.399335464008006,
+                35.11550339708947,
+                0
+              ],
+              [
+                9.399640133237813,
+                35.11481340277536,
+                0
+              ],
+              [
+                9.40015586015025,
+                35.11496715875479,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6664,
+        "LOT_NUM": 69,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4080,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 70,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399640133237813,
+                35.11481340277536,
+                0
+              ],
+              [
+                9.399335464008006,
+                35.11550339708947,
+                0
+              ],
+              [
+                9.398821159305793,
+                35.11534641562538,
+                0
+              ],
+              [
+                9.399106448082463,
+                35.11470033519758,
+                0
+              ],
+              [
+                9.399124411584733,
+                35.1146596544928,
+                0
+              ],
+              [
+                9.399640133237813,
+                35.11481340277536,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6665,
+        "LOT_NUM": 70,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4060,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 71,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399106448082463,
+                35.11470033519758,
+                0
+              ],
+              [
+                9.398821159305793,
+                35.11534641562538,
+                0
+              ],
+              [
+                9.39830685656233,
+                35.11518943286367,
+                0
+              ],
+              [
+                9.39859072590733,
+                35.11454658012882,
+                0
+              ],
+              [
+                9.399106448082463,
+                35.11470033519758,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6666,
+        "LOT_NUM": 71,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3805,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 72,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39859072590733,
+                35.11454658012882,
+                0
+              ],
+              [
+                9.39830685656233,
+                35.11518943286367,
+                0
+              ],
+              [
+                9.397792555773272,
+                35.11503244790265,
+                0
+              ],
+              [
+                9.398074997973819,
+                35.11439282377606,
+                0
+              ],
+              [
+                9.39859072590733,
+                35.11454658012882,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6667,
+        "LOT_NUM": 72,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3785,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 73,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398074997973819,
+                35.11439282377606,
+                0
+              ],
+              [
+                9.397792555773272,
+                35.11503244790265,
+                0
+              ],
+              [
+                9.397278256978018,
+                35.11487546885771,
+                0
+              ],
+              [
+                9.397559279632066,
+                35.11423906338369,
+                0
+              ],
+              [
+                9.398074997973819,
+                35.11439282377606,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6668,
+        "LOT_NUM": 73,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3765,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 74,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397559279632066,
+                35.11423906338369,
+                0
+              ],
+              [
+                9.397278256978018,
+                35.11487546885771,
+                0
+              ],
+              [
+                9.39676397102785,
+                35.11471847044521,
+                0
+              ],
+              [
+                9.39706152760352,
+                35.11404461946959,
+                0
+              ],
+              [
+                9.397577243806628,
+                35.11419838290064,
+                0
+              ],
+              [
+                9.397559279632066,
+                35.11423906338369,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6669,
+        "LOT_NUM": 74,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3985,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 75,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39706152760352,
+                35.11404461946959,
+                0
+              ],
+              [
+                9.39676397102785,
+                35.11471847044521,
+                0
+              ],
+              [
+                9.396249676102153,
+                35.11456147888656,
+                0
+              ],
+              [
+                9.396545815531606,
+                35.11389085742734,
+                0
+              ],
+              [
+                9.39706152760352,
+                35.11404461946959,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6670,
+        "LOT_NUM": 75,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3965,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 76,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396545815531606,
+                35.11389085742734,
+                0
+              ],
+              [
+                9.396249676102153,
+                35.11456147888656,
+                0
+              ],
+              [
+                9.395735383130965,
+                35.11440448512874,
+                0
+              ],
+              [
+                9.395214816800062,
+                35.11424557904938,
+                0
+              ],
+              [
+                9.395865049301763,
+                35.11387573698412,
+                0
+              ],
+              [
+                9.396329461147687,
+                35.11382634720218,
+                0
+              ],
+              [
+                9.396545815531606,
+                35.11389085742734,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6671,
+        "LOT_NUM": 76,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5510,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 77,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.395735383130965,
+                35.11440448512874,
+                0
+              ],
+              [
+                9.395411349053262,
+                35.11513822216297,
+                0
+              ],
+              [
+                9.395301917737592,
+                35.11510240659118,
+                0
+              ],
+              [
+                9.395195152838374,
+                35.11506151636669,
+                0
+              ],
+              [
+                9.395091401797245,
+                35.11501568562193,
+                0
+              ],
+              [
+                9.394991004441303,
+                35.11496506294262,
+                0
+              ],
+              [
+                9.394894287509024,
+                35.11490981409065,
+                0
+              ],
+              [
+                9.394801565734447,
+                35.11485011929526,
+                0
+              ],
+              [
+                9.394713141842622,
+                35.11478617235117,
+                0
+              ],
+              [
+                9.394629305465255,
+                35.11471818332718,
+                0
+              ],
+              [
+                9.394647817874686,
+                35.11456806879509,
+                0
+              ],
+              [
+                9.395214816800062,
+                35.11424557904938,
+                0
+              ],
+              [
+                9.395735383130965,
+                35.11440448512874,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6672,
+        "LOT_NUM": 77,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 5980,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 78,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.396249676102153,
+                35.11456147888656,
+                0
+              ],
+              [
+                9.395927067999779,
+                35.1152919844499,
+                0
+              ],
+              [
+                9.395415986720884,
+                35.11513959568323,
+                0
+              ],
+              [
+                9.395411349053262,
+                35.11513822216297,
+                0
+              ],
+              [
+                9.395735383130965,
+                35.11440448512874,
+                0
+              ],
+              [
+                9.396249676102153,
+                35.11456147888656,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6673,
+        "LOT_NUM": 78,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4320,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 79,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39676397102785,
+                35.11471847044521,
+                0
+              ],
+              [
+                9.39644278891343,
+                35.11544575444474,
+                0
+              ],
+              [
+                9.395927067999779,
+                35.1152919844499,
+                0
+              ],
+              [
+                9.396249676102153,
+                35.11456147888656,
+                0
+              ],
+              [
+                9.39676397102785,
+                35.11471847044521,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6674,
+        "LOT_NUM": 79,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4300,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 80,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397278256978018,
+                35.11487546885771,
+                0
+              ],
+              [
+                9.396958522715794,
+                35.11559952129099,
+                0
+              ],
+              [
+                9.39644278891343,
+                35.11544575444474,
+                0
+              ],
+              [
+                9.39676397102785,
+                35.11471847044521,
+                0
+              ],
+              [
+                9.397278256978018,
+                35.11487546885771,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6675,
+        "LOT_NUM": 80,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4280,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 81,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.397792555773272,
+                35.11503244790265,
+                0
+              ],
+              [
+                9.397474247419632,
+                35.11575327694514,
+                0
+              ],
+              [
+                9.396958522715794,
+                35.11559952129099,
+                0
+              ],
+              [
+                9.397278256978018,
+                35.11487546885771,
+                0
+              ],
+              [
+                9.397792555773272,
+                35.11503244790265,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6676,
+        "LOT_NUM": 81,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4260,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 82,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.39830685656233,
+                35.11518943286367,
+                0
+              ],
+              [
+                9.397989974090711,
+                35.11590704030704,
+                0
+              ],
+              [
+                9.397474247419632,
+                35.11575327694514,
+                0
+              ],
+              [
+                9.397792555773272,
+                35.11503244790265,
+                0
+              ],
+              [
+                9.39830685656233,
+                35.11518943286367,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6677,
+        "LOT_NUM": 82,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4240,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 83,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.398821159305793,
+                35.11534641562538,
+                0
+              ],
+              [
+                9.398505702676475,
+                35.11606080055621,
+                0
+              ],
+              [
+                9.397989974090711,
+                35.11590704030704,
+                0
+              ],
+              [
+                9.39830685656233,
+                35.11518943286367,
+                0
+              ],
+              [
+                9.398821159305793,
+                35.11534641562538,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6678,
+        "LOT_NUM": 83,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4225,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 84,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399335464008006,
+                35.11550339708947,
+                0
+              ],
+              [
+                9.399021433137321,
+                35.11621454957727,
+                0
+              ],
+              [
+                9.398505702676475,
+                35.11606080055621,
+                0
+              ],
+              [
+                9.398821159305793,
+                35.11534641562538,
+                0
+              ],
+              [
+                9.399335464008006,
+                35.11550339708947,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6679,
+        "LOT_NUM": 84,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4205,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 85,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.399849770660165,
+                35.11566037545246,
+                0
+              ],
+              [
+                9.399537165561089,
+                35.11636830540427,
+                0
+              ],
+              [
+                9.399021433137321,
+                35.11621454957727,
+                0
+              ],
+              [
+                9.399335464008006,
+                35.11550339708947,
+                0
+              ],
+              [
+                9.399849770660165,
+                35.11566037545246,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6680,
+        "LOT_NUM": 85,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4185,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 86,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40036407050953,
+                35.11581735615356,
+                0
+              ],
+              [
+                9.400052899908232,
+                35.11652205992185,
+                0
+              ],
+              [
+                9.399537165561089,
+                35.11636830540427,
+                0
+              ],
+              [
+                9.399849770660165,
+                35.11566037545246,
+                0
+              ],
+              [
+                9.40036407050953,
+                35.11581735615356,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6681,
+        "LOT_NUM": 86,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 4165,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 87,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.400619156991125,
+                35.11656056787449,
+                0
+              ],
+              [
+                9.400458031368524,
+                35.11664282218346,
+                0
+              ],
+              [
+                9.400052899908232,
+                35.11652205992185,
+                0
+              ],
+              [
+                9.40036407050953,
+                35.11581735615356,
+                0
+              ],
+              [
+                9.400705641610532,
+                35.11592160604241,
+                0
+              ],
+              [
+                9.400619156991125,
+                35.11656056787449,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6682,
+        "LOT_NUM": 87,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 3500,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 88,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.401618110318612,
+                35.11782306564984,
+                0
+              ],
+              [
+                9.401584141270323,
+                35.11805272246031,
+                0
+              ],
+              [
+                9.401373175090667,
+                35.11798965164219,
+                0
+              ],
+              [
+                9.401411336260558,
+                35.11776142826312,
+                0
+              ],
+              [
+                9.401569587521182,
+                35.11780860233067,
+                0
+              ],
+              [
+                9.401618110318612,
+                35.11782306564984,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6683,
+        "LOT_NUM": 88,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 500,
+        "LOT_PRIX": 60
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 89,
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                9.40156978063637,
+                35.11780747724743,
+                0
+              ],
+              [
+                9.401579396536485,
+                35.11775249464007,
+                0
+              ],
+              [
+                9.401626323191996,
+                35.11776753944246,
+                0
+              ],
+              [
+                9.401618110318612,
+                35.11782306564984,
+                0
+              ],
+              [
+                9.40156978063637,
+                35.11780747724743,
+                0
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "ZONE_ID": 931899,
+        "ZONE_NAME_FR": "OM Laatham Sidi Bouzid",
+        "GVT_LIB_FR": "Sidi Bouzid",
+        "LOT_ID": 6684,
+        "LOT_NUM": 89,
+        "LOT_ETAT": 1,
+        "LOT_ETAPE": 1,
+        "LOT_LIB_ETAPE": "Disponible",
+        "LOT_SUP_LOTIS": 30,
+        "LOT_PRIX": 60
+      }
+    }
+  ]
+}

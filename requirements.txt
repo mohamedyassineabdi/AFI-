@@ -1,0 +1,2 @@
+# Tested Python dependencies and hashes for supported PyPI release artifacts.
+-r requirements-hashed.txt

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Archives des Request templates - AFI</title>
+	<atom:link href="https://www.afi.nat.tn/en/docs-category/request-templates/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.afi.nat.tn/en/docs-category/request-templates/</link>
+	<description>Agence Fonciere Industrielle</description>
+	<lastBuildDate>Thu, 08 Aug 2024 10:13:30 +0000</lastBuildDate>
+	<language>en-GB</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.afi.nat.tn/wp-content/uploads/2023/04/cropped-android-chrome-192x192-1-32x32.png</url>
+	<title>Archives des Request templates - AFI</title>
+	<link>https://www.afi.nat.tn/en/docs-category/request-templates/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<item>
+		<title>Demande d&#8217;acquisition</title>
+		<link>https://www.afi.nat.tn/en/docs/demande-dacquisition-2/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=demande-dacquisition-2</link>
+					<comments>https://www.afi.nat.tn/en/docs/demande-dacquisition-2/#respond</comments>
+		
+		<dc:creator><![CDATA[wael]]></dc:creator>
+		<pubDate>Thu, 08 Aug 2024 10:13:28 +0000</pubDate>
+				<guid isPermaLink="false">https://afi.ulysse.media/?post_type=docs&#038;p=5464</guid>
+
+					<description><![CDATA[<p>L’article <a href="https://www.afi.nat.tn/en/docs/demande-dacquisition-2/">Demande d&#8217;acquisition</a> est apparu en premier sur <a href="https://www.afi.nat.tn/en/home-page/">AFI</a>.</p>
+]]></description>
+										<content:encoded><![CDATA[
+<div data-wp-interactive="core/file" class="wp-block-file"><object data-wp-bind--hidden="!state.hasPdfPreview" hidden class="wp-block-file__embed" data="https://www.afi.nat.tn/wp-content/uploads/2024/04/DEMANDE-dacquisition-FR.pdf" type="application/pdf" style="width:100%;height:600px" aria-label="Embed of DEMANDE d&apos;acquisition FR."></object><a id="wp-block-file--media-56b8e9ed-47f0-49ff-b040-a744a34cf8c2" href="https://www.afi.nat.tn/wp-content/uploads/2024/04/DEMANDE-dacquisition-FR.pdf">DEMANDE d&#8217;acquisition FR</a><a href="https://www.afi.nat.tn/wp-content/uploads/2024/04/DEMANDE-dacquisition-FR.pdf" class="wp-block-file__button wp-element-button" download aria-describedby="wp-block-file--media-56b8e9ed-47f0-49ff-b040-a744a34cf8c2">Télécharger</a></div>
+<p>L’article <a href="https://www.afi.nat.tn/en/docs/demande-dacquisition-2/">Demande d&#8217;acquisition</a> est apparu en premier sur <a href="https://www.afi.nat.tn/en/home-page/">AFI</a>.</p>
+]]></content:encoded>
+					
+					<wfw:commentRss>https://www.afi.nat.tn/en/docs/demande-dacquisition-2/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

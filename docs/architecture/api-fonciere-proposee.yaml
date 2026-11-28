@@ -1,0 +1,130 @@
+openapi: 3.1.0
+info:
+  title: AFI — proposition de contrat de lecture foncière
+  version: 0.1.0
+  description: >-
+    Proposition de travail non implémentée et non validée par l'AFI. Les
+    données de démonstration ne doivent pas être utilisées en production.
+servers:
+  - url: /api
+paths:
+  /v1/zones:
+    get:
+      summary: Rechercher des zones industrielles
+      parameters:
+        - $ref: '#/components/parameters/langue'
+        - in: query
+          name: gouvernorat
+          schema: {type: string, maxLength: 100}
+        - $ref: '#/components/parameters/curseur'
+      responses:
+        '200':
+          description: Page de résultats et provenance
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [elements, prochain_curseur, provenance]
+                properties:
+                  elements: {type: array, items: {$ref: '#/components/schemas/Zone'}}
+                  prochain_curseur: {type: [string, 'null']}
+                  provenance: {$ref: '#/components/schemas/Provenance'}
+        '400': {$ref: '#/components/responses/ParametreInvalide'}
+        '503': {$ref: '#/components/responses/Indisponible'}
+  /v1/terrains:
+    get:
+      summary: Rechercher des terrains
+      parameters:
+        - $ref: '#/components/parameters/langue'
+        - in: query
+          name: zone_id
+          schema: {type: string, maxLength: 100}
+        - in: query
+          name: superficie_min_m2
+          schema: {type: number, minimum: 0}
+        - in: query
+          name: prix_max_dt_m2
+          schema: {type: number, minimum: 0}
+        - $ref: '#/components/parameters/curseur'
+      responses:
+        '200':
+          description: Page de résultats et provenance
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [elements, prochain_curseur, provenance]
+                properties:
+                  elements: {type: array, items: {$ref: '#/components/schemas/Terrain'}}
+                  prochain_curseur: {type: [string, 'null']}
+                  provenance: {$ref: '#/components/schemas/Provenance'}
+        '400': {$ref: '#/components/responses/ParametreInvalide'}
+        '503': {$ref: '#/components/responses/Indisponible'}
+  /v1/zones/{zone_id}/geometrie:
+    get:
+      summary: Obtenir la géométrie disponible d'une zone
+      parameters:
+        - in: path
+          name: zone_id
+          required: true
+          schema: {type: string, minLength: 1, maxLength: 100}
+      responses:
+        '200':
+          description: Géométrie GeoJSON validée et provenance
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [geojson, provenance]
+                properties:
+                  geojson: {type: object, description: FeatureCollection GeoJSON à valider par le service.}
+                  provenance: {$ref: '#/components/schemas/Provenance'}
+        '404':
+          description: Zone inconnue ou géométrie non publiée, distinguées par le code.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [code]
+                properties:
+                  code: {type: string, enum: [zone_inconnue, geometrie_non_publiee]}
+        '503': {$ref: '#/components/responses/Indisponible'}
+components:
+  parameters:
+    langue:
+      in: query
+      name: langue
+      schema: {type: string, enum: [fr, ar, en], default: fr}
+    curseur:
+      in: query
+      name: curseur
+      schema: {type: string, maxLength: 500}
+  responses:
+    ParametreInvalide: {description: Paramètre de recherche invalide.}
+    Indisponible: {description: Source temporairement indisponible ; ne signifie pas absence de terrain.}
+  schemas:
+    Provenance:
+      type: object
+      required: [source, date_collecte, date_mise_a_jour_metier]
+      properties:
+        source: {type: string, minLength: 1}
+        date_collecte: {type: string, format: date-time}
+        date_mise_a_jour_metier: {type: [string, 'null'], format: date-time}
+    Zone:
+      type: object
+      required: [id, nom, gouvernorat, etat]
+      properties:
+        id: {type: string}
+        nom: {type: string}
+        gouvernorat: {type: [string, 'null']}
+        etat: {type: [string, 'null'], description: Valeurs métier à confirmer.}
+    Terrain:
+      type: object
+      required: [id, zone_id, numero, superficie_m2, prix_dt_m2, statut]
+      properties:
+        id: {type: string}
+        zone_id: {type: string}
+        numero: {type: string}
+        superficie_m2: {type: [number, 'null'], minimum: 0}
+        prix_dt_m2: {type: [number, 'null'], minimum: 0}
+        statut: {type: [string, 'null'], description: Valeurs métier à confirmer.}

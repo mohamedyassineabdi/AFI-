@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	>
+
+<channel>
+	<title>Archives des مناطق مهيئة - AFI</title>
+	<atom:link href="https://www.afi.nat.tn/category/%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%85%D9%87%D9%8A%D8%A6%D8%A9/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.afi.nat.tn/category/مناطق-مهيئة/</link>
+	<description>Agence Fonciere Industrielle</description>
+	<lastBuildDate>Fri, 09 Oct 2026 15:25:37 +0000</lastBuildDate>
+	<language>ar</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.afi.nat.tn/wp-content/uploads/2023/04/cropped-android-chrome-192x192-1-32x32.png</url>
+	<title>Archives des مناطق مهيئة - AFI</title>
+	<link>https://www.afi.nat.tn/category/مناطق-مهيئة/</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+</channel>
+</rss>

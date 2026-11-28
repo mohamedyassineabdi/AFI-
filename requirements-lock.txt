@@ -1,0 +1,9 @@
+# Tested with Python 3.12; update and re-audit regularly.
+requests==2.34.2
+beautifulsoup4==4.15.0
+urllib3==2.8.0
+certifi==2026.11.20
+idna==3.20
+charset-normalizer==3.5.3
+soupsieve==4.1.3
+typing-extensions==4.15.0

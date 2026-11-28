@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>Copie locale non officielle — AFI :: Carte Interactive des zones industrielles en Tunisie</title>
+
+  <meta content="width=device-width, initial-scale=1" name="viewport">
+
+  <link rel="stylesheet" href="../bootstrap/css/bootstrap.min.css">
+
+  <link rel="stylesheet" href="/_vendor/cdnjs.cloudflare.com/ajax/libs/font-awesome/4.5.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="/_vendor/cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css">
+   <link rel="stylesheet" type="text/css" href="/_vendor/cdn.datatables.net/v/dt/dt-1.13.1/r-2.4.0/sb-1.4.0/datatables.min.css"/>
+  <link rel="stylesheet" type="text/css" href="/_vendor/cdn.datatables.net/buttons/2.3.6/css/buttons.dataTables.min.css">
+  <link rel="stylesheet" href="css/AdminLTE.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+  <link rel="stylesheet" href="css/skins/_all-skins.min.css">
+  <link rel="stylesheet" href="/_vendor/unpkg.com/leaflet@1.8.0/dist/leaflet.css" crossorigin=""/>
+  <link rel="stylesheet" href="plugins/leaflet/leaflet.fullscreen.css">
+  <link rel="stylesheet" href="/_vendor/cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.3.1/css/ion.rangeSlider.min.css"/>
+  <link rel="stylesheet" href="/_vendor/cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+  
+  <style>
+  .leaflet-popup-content{font-size: 14px;
+    width: 175px;}
+  .leaflet-tooltip{
+		font-size:14px;
+		font-weight: Bold;
+		padding:2px;
+		background-color: transparent;
+		border:0;
+		box-shadow: none;
+	}
+	.leaflet-touch .leaflet-control-layers-toggle {
+		width: 32px;
+		height: 32px;
+	}
+	
+	.swiper {
+  width: 600px;
+  height: 300px;
+}
+
+.overlay{
+    display: none;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10001;
+    background: rgba(255,255,255,0.8) url("img/loading.gif") center no-repeat;
+}
+/* Turn off scrollbar when body element has the loading class */
+body.loading{
+    overflow: hidden;   
+}
+/* Make spinner image visible when body element has the loading class */
+body.loading .overlay{
+    display: block;
+}
+
+.leaflet-container a.btn {
+    color: #fff !important;
+	margin:5px auto;
+}	
+  </style>
+  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+  <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
+  <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+  <![endif]-->
+<script src="/security.js"></script><script src="/local-zone-index.js"></script><style>.fa{font-family:Arial,sans-serif!important}.fa-arrow-left:before{content:"←"}.fa-map-marker:before{content:"●"}.fa-remove:before{content:"×"}.fa-th-list:before{content:"☰"}</style></head>
+<body class="hold-transition skin-blue layout-top-nav"><div id="local-notice" style="position:fixed;bottom:58px;left:8px;z-index:1000;background:#fff5d9;color:#684900;padding:4px 8px;border:1px solid #d6a74b;border-radius:3px;font-size:12px;pointer-events:none">COPIE LOCALE NON OFFICIELLE · Données capturées · Carte partielle</div>
+<div class="wrapper">  <!-- Content Wrapper. Contains page content -->
+  <div class="content-wrapper">
+    
+	<!-- Main content -->
+    <section class="apps-content container p-0">
+	<div id='map'></div>
+		<div class="row p-0">
+			<div class="col-lg-12 col-xs-12">
+				<div class="box">
+					<div class="box-header p-0">
+						<div id="apps_search">
+							<button id="apps_BtnCancel" class="btn btn-flat" type="button" aria-label="Retour à la carte"><i class="fa fa-fw fa-arrow-left" aria-hidden="true"></i></button>
+							<label class="sr-only" for="apps_SearchInput">Rechercher une zone ou une région</label>
+							<input id="apps_SearchInput" type="text" class="form-control input-lg" placeholder="Une zone, une région, ...">
+							<button id="apps_BtnFilter" class="btn btn-flat" type="button">Filtrer</button>
+							<button id="apps_BtnCancelFilter" class="btn btn-flat" style="display:none" type="button" aria-label="Fermer les filtres"><i class="fa fa-remove" aria-hidden="true"></i></button>
+							
+						</div>
+						<div id="apps_SearchResults" style="display: none;">
+							<div id="apps_boxresult">
+
+							</div>
+							<!--
+							<div class="p-10">
+								<div class="form-group">
+									<label class="col-xs-4 control-label">Superficie:</label>
+									<div class="col-xs-8">
+										<input type="text" class="form-control range-superficie" id="range_superficie" name="range_surface" value="" />
+									</div>
+								</div>
+								<div class="form-group">
+									<label class="col-xs-4 control-label">Prix:</label>
+									<div class="col-xs-8">
+										<input type="text" class="form-control range-prix" id="range_prix" name="range_prix" value="" />
+									</div>
+								</div>
+							
+							</div>
+							-->
+							
+							<div class="row p-10">
+								<div class="col-md-6 form-group">
+									<label for="range-superficie">Superficie en m²:</label>
+									<input type="text" class="range-superficie" id="range-superficie" name="range_surface" value="" />
+								 </div>
+								<div class="col-md-6 form-group">
+									<label for="range-prix">Prix du m² en Tnd:</label>
+									<input type="text" class="range-prix" id="range-prix" name="range_prix" value="" />
+								 </div>
+							 </div>
+							 
+							 <div id="apps_filter_result" class="p-10">
+							 </div>
+			
+			
+							<div id="apps_filter_lots" class="p-10">
+
+							</div>
+							<!--
+							<div id="apps_filter_buttons">
+								<div class="row">
+									<div class="col-xs-6">
+										<button class="btn btn-primary btn-md btn-block" href="#" id="apps_btn_filtre_go">Filtrer</button>
+									 </div>
+									<div class="col-xs-6">
+										<button class="btn btn-secondary btn-md btn-block" href="#" id="apps_btn_reset_filter">Réinitialiser</button>
+									 </div>
+								 </div>
+							 </div>
+							 -->
+						</div>
+						</div>
+					<div class="box-body p-0">
+						
+					</div>
+				</div><!-- /.box-body -->
+			</div>
+			
+			
+		</div>
+		
+		<div id="apps_box_filter" style="display:none">
+
+			
+
+		</div>
+							
+		<div id="apps_lots" style="display:none">
+			
+		</div>
+		<div id="apps_panels" style="display:none">
+			
+		</div>		
+		<nav class="apps_nav">
+		  <a id="btn_explore" href="#" class="apps_nav_link">
+			<i class="fa fa-fw fa-map-marker apps_nav_icon"></i>
+			<span class="apps_nav_text">Découvrir</span>
+		  </a>
+		  <a href="./liste.php" class="apps_nav_link">
+			<i class="fa fa-fw fa-th-list apps_nav_icon"></i>
+			<span class="apps_nav_text">Lots disponibles</span>
+		  </a>
+		  <a href="#" class="apps_nav_link">
+			<img height="50" src="img/logo-afi.png">
+		  </a>
+		</nav>
+						
+						
+    </section>
+    <!-- /.content -->
+  </div>
+  <!-- /.content-wrapper -->
+<div class="overlay"></div>
+<div id="app_modals"></div>
+
+
+<div class="modal" id="modal_discalmer" tabindex="-1" role="dialog" aria-labelledby="ModalLabel_DISCALMER">
+<div class="modal-dialog" role="document">
+		<div class="modal-content">
+			<div class="modal-header">
+				<h4 class="modal-title" id="ModalLabel_DISCALMER">DISCLAMER</h4>
+			</div>
+			<div class="modal-body">
+				<p>
+				Cher(e)s internaute,
+				<br>
+				Ce site est la version bêta de la carte interactive des zones industrielles AFI.
+				Certaines informations sont en cours de validation. Si vous trouverez des données manquantes, imprécises voire erronées, n'hésitez pas à nous les signaler par email sur l'adresse suivante: reclamation@afi.nat.tn
+				<br>
+				Les plans affichés sont présentés à titre indicatif et approximatif. Ils ne reflètent en aucun cas la délimitation exacte des lots ou des voileries.
+				La version finale sera publiée bientôt.
+				</p>
+					<div class="modal-footer">
+						<button type="button" class="btn btn-primary" data-dismiss="modal">Continuer</button>
+					</div>
+				</div>
+		</div>
+	</div>
+	
+	
+</div>
+<!-- ./wrapper -->
+
+<!-- jQuery 3.8.0 -->
+<script src="plugins/jQuery/jquery-3.8.0.min.js"></script>
+<!-- jQuery UI 1.11.4 -->
+<!-- Resolve conflict in jQuery UI tooltip with Bootstrap tooltip -->
+<!-- Bootstrap 3.3.6 -->
+<script src="/dialogs.js"></script>
+
+
+
+<!-- Slimscroll -->
+<!-- FastClick -->
+<!-- AdminLTE App 
+<script src="../dist/js/app.min.js"></script>-->
+
+
+<!--<script src="dist/js/demo.js"></script>-->
+<script src="/_vendor/unpkg.com/leaflet@1.8.0/dist/leaflet.js" crossorigin=""></script>
+<script src="plugins/leaflet/Leaflet.fullscreen.min.js"></script>
+<script src="plugins/leaflet/L.Control.Locate.js"></script>
+<script src="/_vendor/cdnjs.cloudflare.com/ajax/libs/ion-rangeslider/2.3.1/js/ion.rangeSlider.min.js"></script>
+<!-- Google tag (gtag.js) -->
+
+</body>
+</html><script src="/map-app.js"></script>

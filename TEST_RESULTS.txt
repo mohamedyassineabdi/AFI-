@@ -1,0 +1,26 @@
+test_css (__main__.Tests.test_css) ... ok
+test_data (__main__.Tests.test_data) ... ok
+test_gis_routes (__main__.Tests.test_gis_routes) ... 127.0.0.1 - - [24/Nov/2026 13:02:15] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /apps-lots.php HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /data/lots.php HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /data/lots_kml.php?zone_id=930607 HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /data/zone-commodites.php?zone_id=930607 HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /data/lots_kml.php?zone_id=0 HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "GET /liste.php HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:15] "POST / HTTP/1.1" 405 -
+ok
+test_har_import_replay (__main__.Tests.test_har_import_replay) ... 127.0.0.1 - - [24/Nov/2026 13:02:16] "GET /fr/page-daccueil/ HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:16] "GET /unknown/ HTTP/1.1" 404 -
+127.0.0.1 - - [24/Nov/2026 13:02:16] "GET /_coverage HTTP/1.1" 200 -
+127.0.0.1 - - [24/Nov/2026 13:02:16] "POST / HTTP/1.1" 405 -
+ok
+test_rewrite (__main__.Tests.test_rewrite) ... ok
+test_sanitize (__main__.Tests.test_sanitize) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.155s
+
+OK
+Imported 1 public GET response bodies. Review the capture for personal information before using.
+
+Browser check: blocked by environment: net::ERR_BLOCKED_BY_ADMINISTRATOR. No visual parity claim.

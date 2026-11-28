@@ -1,0 +1,17 @@
+# Normalise text files; keep Windows launchers in CRLF and shell scripts in LF.
+* text=auto
+*.bat text eol=crlf
+*.sh text eol=lf
+
+# Captured responses and media are stored byte-for-byte.
+institutional/store/** binary
+*.mp4 binary
+*.webp binary
+*.png binary
+*.gif binary
+*.ico binary
+*.zip binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary

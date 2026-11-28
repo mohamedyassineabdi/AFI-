@@ -1,0 +1,20 @@
+{
+  "status": "ready",
+  "frameCount": 150,
+  "format": "webp",
+  "variants": [
+    "desktop",
+    "mobile"
+  ],
+  "sourceWidth": 1280,
+  "sourceHeight": 720,
+  "bounds": [
+    0.0,
+    0.18,
+    0.38,
+    0.66,
+    1.0
+  ],
+  "version": 1795887194,
+  "source": "gemini_generated_video_bdadafa8.mp4"
+}
